@@ -1,0 +1,23 @@
+name: WeebReader
+options:
+  bundleIdPrefix: com.example
+targets:
+  WeebReader:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources: [Sources]
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: WeebReader
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.weebreader
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
